@@ -1,0 +1,18 @@
+{
+  "name": "csv-export-live-dashboard",
+  "version": "1.0.0",
+  "description": "Live dashboard for streaming CSV exports with realtime progress over WebSockets",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "verify": "node scripts/verify.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "pg": "^8.13.1",
+    "redis": "^4.7.0",
+    "uuid": "^11.0.3",
+    "ws": "^8.18.0"
+  }
+}
